@@ -1,0 +1,131 @@
+Fri Dec 26 17:29:08 AST 2025 D/Util: Network SSID: = <unknown ssid>
+ speed :433
+txLinkSpeedMbps:433
+rxLinkSpeedMbps-1
+ ipAddress= 192.168.18.9
+Fri Dec 26 17:29:08 AST 2025 D/Util: wifiName=<unknown ssid>, curIpAddress=192.168.18.9
+Fri Dec 26 17:29:08 AST 2025 D/SplashScreen: packageName=com.airbeamtv.rokuapp packageNamecom.airbeamtv.roku
+Fri Dec 26 17:29:08 AST 2025 D/DummyMirrorToTVSDK: DummyMirrorToTVSDK init Roku Screen Mirroring + Cast
+Fri Dec 26 17:29:08 AST 2025 D/DeviceManager: DeviceManager started
+Fri Dec 26 17:29:08 AST 2025 D/SplashScreen: startDLNAService
+Fri Dec 26 17:29:08 AST 2025 D/UpnpSingleton: initInstance
+Fri Dec 26 17:29:08 AST 2025 D/FlingController: startDiscovery
+Fri Dec 26 17:29:08 AST 2025 D/CastController: CastController
+Fri Dec 26 17:29:09 AST 2025 D/DeviceManager:  got a roku device (RemoteDevice) Identity: (RemoteDeviceIdentity) UDN: uuid:28000000-0000-1000-8000-f0a3b2330aad, Descriptor: http://192.168.18.6:8060/dial/dd.xml, Root: true model Name C139X friendlyName 55" TCL Roku TV
+Fri Dec 26 17:29:09 AST 2025 D/KRenderer: device 55" TCL Roku TV has manufacturer TCL manufacturerURL support.tcl.com/ca modelName C139X
+Fri Dec 26 17:29:09 AST 2025 D/KRenderer: device 55" TCL Roku TV does not have AVTransport
+Fri Dec 26 17:29:09 AST 2025 D/KRenderer: device 55" TCL Roku TV alias TCLTV modelNameC139X
+Fri Dec 26 17:29:09 AST 2025 D/RokuRenderer: RokuRenderer 55" TCL Roku TV
+Fri Dec 26 17:29:16 AST 2025 D/HomeFragment: onResume
+Fri Dec 26 17:29:16 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:29:16 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:29:16 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:29:16 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:29:16 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:29:17 AST 2025 D/Util: wifiName=<unknown ssid>, curIpAddress=192.168.18.9
+Fri Dec 26 17:29:17 AST 2025 D/HomeActivity: wifi is connected
+Fri Dec 26 17:29:17 AST 2025 D/HomeFragment: consent load error = No available form can be built. consent status=1
+Fri Dec 26 17:29:20 AST 2025 D/GoogleAppstoreReview: Review flow completed successfully
+Fri Dec 26 17:29:21 AST 2025 D/HomeFragment: onResume
+Fri Dec 26 17:29:21 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:29:21 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:29:21 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:29:21 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:29:21 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:29:23 AST 2025 D/RendererListFragment: selected renderer manufacturer tcl
+Fri Dec 26 17:29:23 AST 2025 D/DeviceManager: setting as cur device 55" TCL Roku TV alias = ROKU current device null
+Fri Dec 26 17:29:23 AST 2025 D/DeviceManager: setting currentDevice Successfull
+Fri Dec 26 17:29:23 AST 2025 D/DummyMirrorToTVSDK: setCurRenderer55" TCL Roku TV
+Fri Dec 26 17:29:36 AST 2025 D/HomeFragment: onResume
+Fri Dec 26 17:29:36 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:29:36 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:29:36 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:29:36 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:29:36 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:30:30 AST 2025 D/HomeFragment: onResume
+Fri Dec 26 17:30:30 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:30:30 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:30:30 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:30:30 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:30:30 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:30:36 AST 2025 D/DeviceManager: unsetting the cur device
+Fri Dec 26 17:30:36 AST 2025 D/DummyMirrorToTVSDK: new TransportState val STOPPED old val=null
+Fri Dec 26 17:30:36 AST 2025 D/DummyMirrorToTVSDK: stopping with val=STOPPED
+Fri Dec 26 17:30:36 AST 2025 D/NativeWrapper: NativeWrapper library  loaded
+Fri Dec 26 17:30:36 AST 2025 D/NativeWrapper: Create a new NativeWrapper for a TS / DLNA device with alias "<NULL>". Min bytes per sec = 0. Min bytes per sec when not playing = 0. isWaitingForStreamData = YES
+Fri Dec 26 17:30:36 AST 2025 D/DummyMirrorToTVSDK: setCurRenderernull
+Fri Dec 26 17:30:36 AST 2025 D/HomeActivity: goBackToHomePage
+Fri Dec 26 17:30:36 AST 2025 D/HomeFragment: onResume
+Fri Dec 26 17:30:36 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:30:36 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:30:36 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:30:36 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:30:36 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:30:36 AST 2025 D/HomeFragment: onResume
+Fri Dec 26 17:30:36 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:30:36 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:30:36 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:30:36 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:30:36 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:30:40 AST 2025 D/RendererListFragment: selected renderer manufacturer tcl
+Fri Dec 26 17:30:40 AST 2025 D/DeviceManager: setting as cur device 55" TCL Roku TV alias = ROKU current device null
+Fri Dec 26 17:30:40 AST 2025 D/DeviceManager: setting currentDevice Successfull
+Fri Dec 26 17:30:40 AST 2025 D/DummyMirrorToTVSDK: setCurRenderer55" TCL Roku TV
+Fri Dec 26 17:30:52 AST 2025 D/HomeFragment: onResume
+Fri Dec 26 17:30:52 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:30:52 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:30:52 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:30:52 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:30:52 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:31:15 AST 2025 D/HomeFragment: onResume
+Fri Dec 26 17:31:15 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:31:15 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:31:15 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:31:15 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:31:15 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:31:17 AST 2025 D/DeviceManager: unsetting the cur device
+Fri Dec 26 17:31:17 AST 2025 D/DummyMirrorToTVSDK: new TransportState val STOPPED old val=MIRRORING_TO_TV_STOPPED
+Fri Dec 26 17:31:17 AST 2025 D/DummyMirrorToTVSDK: setCurRenderernull
+Fri Dec 26 17:31:17 AST 2025 D/HomeActivity: goBackToHomePage
+Fri Dec 26 17:31:17 AST 2025 D/HomeFragment: onResume
+Fri Dec 26 17:31:17 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:31:17 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:31:17 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:31:17 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:31:17 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:31:17 AST 2025 D/HomeFragment: onResume
+Fri Dec 26 17:31:17 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:31:17 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:31:17 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:31:17 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:31:17 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:31:17 AST 2025 D/HomeFragment: onResume
+Fri Dec 26 17:31:17 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:31:17 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:31:17 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:31:17 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:31:17 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:31:22 AST 2025 D/HomeFragment: onResume
+Fri Dec 26 17:31:22 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:31:22 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:31:22 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:31:22 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:31:22 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:31:22 AST 2025 D/HomeFragment: onResume
+Fri Dec 26 17:31:22 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:31:22 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:31:22 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:31:22 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:31:22 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:31:22 AST 2025 D/HomeFragment: onResume
+Fri Dec 26 17:31:22 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:31:22 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:31:22 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:31:22 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:31:22 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:31:22 AST 2025 D/HomeFragment: onResume
+Fri Dec 26 17:31:22 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:31:22 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:31:22 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:31:22 AST 2025 D/HomeFragment: user has no subscription
+Fri Dec 26 17:31:22 AST 2025 D/HomeFragment: user has no subscription
